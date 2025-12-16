@@ -1,0 +1,24 @@
+.navbar-container{
+    height: 90px;
+    max-height: 120px;
+}
+.navbar-bar{
+    height: 90px;
+    width: 100vw;
+    max-height: 120px;
+}
+.bars{
+    position: relative;
+    top:-110px;
+    transform: scale(.6);
+    left: -195px;
+    display: flex;
+}
+.bars img{
+    margin-left:8vw;
+    transition:all ease-in-out .5s;
+}
+.bars:nth-child(1){
+    margin-left: 0px;
+    transition:all ease-in-out .5s;
+}
